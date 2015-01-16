@@ -1,7 +1,8 @@
 ## Credentials
 
 `Login: sketchfab`
-`Pass: BztQP9c^emH^`
+
+`Password: BztQP9c^emH^`
 
 ## Instructions
 
